@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="sr">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Recenzije kupaca — Budite prvi koji ocenjuje</title>
+<script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white">
+  <section class="max-w-[1440px] mx-auto px-10 py-6">
+    <div class="border border-dashed border-[#E5E5E5] rounded-[12px] py-12 px-6 mb-8 flex flex-col items-center text-center">
+      <div class="w-16 h-16 rounded-full bg-[#FFF8E5] flex items-center justify-center mb-4">
+        <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="#F2C862" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+          <polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"></polygon>
+        </svg>
+      </div>
+
+      <h3 class="text-[17px] font-bold text-[#111] mb-1.5">Budite prvi koji ocenjuje</h3>
+      <p class="text-[15px] text-[#777] max-w-[420px] leading-[1.5] mb-5">
+        Ovaj proizvod još nema recenzija. Podelite svoje iskustvo i pomozite drugim kupcima u izboru.
+      </p>
+
+      <button type="button" class="inline-flex items-center gap-2 bg-[#E8192C] text-white text-[14px] font-semibold px-5 py-2.5 rounded-[6px] hover:bg-[#c8111f] transition-colors">
+        <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+          <path d="M12 20h9"></path>
+          <path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"></path>
+        </svg>
+        Napišite recenziju
+      </button>
+    </div>
+  </section>
+</body>
+</html>
